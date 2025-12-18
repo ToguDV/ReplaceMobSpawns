@@ -1,0 +1,7 @@
+replacements:
+  zombifiedToWither:
+      blocks:
+        - NETHER_BRICKS
+      replaced: ZOMBIFIED_PIGLIN
+      replacement: WITHER_SKELETON
+      chance: 1.0

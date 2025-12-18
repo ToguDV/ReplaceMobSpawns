@@ -1,0 +1,12 @@
+name: ReplaceMobSpawns
+version: '1.0-SNAPSHOT'
+main: org.togudv.replaceMobSpawns.ReplaceMobSpawns
+api-version: '1.21'
+authors: [ ToguDV ]
+
+commands:
+  rmsreload:
+    description: Reload plugin configuration and replacements
+    usage: /<command>
+    permission: replacemobspawns.reload
+    permission-message: You do not have permission to run this command.
